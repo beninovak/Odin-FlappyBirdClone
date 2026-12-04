@@ -1,1 +1,2 @@
 Maybe add some kind of hitbox to the barriers -> check for collision every frame, except on barriers which are passed the half way point of the screen - (player width / 2)
+Score counter
