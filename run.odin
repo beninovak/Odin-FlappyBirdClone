@@ -113,16 +113,9 @@ main :: proc() {
             }
         }
 
-        if rl.IsKeyDown(.SPACE) && !jump_pending {
-            jump_pending = true
-            time_since_last_jump = 0.0
-        }
-
-        if jump_pending {
-            time_since_last_jump += frame_time
-            if time_since_last_jump >= jump_cooldown {
-                jump_pending = false
-            }
+        // To pomen, da
+        if rl.IsKeyDown(.SPACE) && bird_velocity_y <= 0.0 {
+            bird_velocity_y = -jump_speed
         }
 
         // Do physics
